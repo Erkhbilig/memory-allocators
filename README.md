@@ -10,7 +10,7 @@ CPU: Intel Core i9-9880H @ 2.30GHz (8 cores, 16 threads)\
 Architecture: x86_64 (32/64-bit)\
 OS: Ubuntu (dual-boot)\
 Turbo Boost: Disabled during benchmarks\
-CPU Governor: performance\
+CPU Governor: performance
 
 ## Allocators
 
