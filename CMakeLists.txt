@@ -22,6 +22,6 @@ FetchContent_Declare(
 )
 FetchContent_MakeAvailable(Google_Benchmark)
 
-add_executable(bench_malloc_v0 bench/bench_malloc.cpp)
+add_executable(bench_malloc_v0 bench/bench_malloc_v0.cpp)
 target_include_directories(bench_malloc_v0 PRIVATE include/)
 target_link_libraries(bench_malloc_v0 PRIVATE benchmark::benchmark_main)
